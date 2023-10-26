@@ -1,7 +1,5 @@
-# Design Overview
+# High level design choices
 This document aims to give you a starting point for understanding what all the projects inside the Sage repo do and some of why some of the high level design descisions were made. 
-
-## High level design choices
 
 ### Plugin Platform Based Application
 The goal of Sage is mainly to allow people in the POE community to easily create features they are passionate about. POE is really lucky to have a community that makes tons of cool tools. That being said most people are not very passionate about setting up Auth flows, building basic UI, wrapping the GGG api, implementing caching layers, ect. To make it easier for people in the community to build cool tools Sage is a plugin first application. The Sage project accomplishes these goals in two parts. 
